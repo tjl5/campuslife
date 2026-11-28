@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0B0B0D"/>
+<path d="M -40 640 C 260 640 300 300 620 300 S 980 700 1260 520 S 1500 220 1700 260" fill="none" stroke="#00BFFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 26" opacity=".9"/><circle cx="1260" cy="520" r="18" fill="#00BFFF"/><text x="82" y="400" font-family="Inter Display" font-size="236" font-weight="900" fill="#fff" letter-spacing="-8.26" text-anchor="start" opacity="1" >Build-a-Bot</text><text x="84" y="610" font-family="Inter Display" font-size="236" font-weight="900" fill="#00BFFF" letter-spacing="-8.26" text-anchor="start" opacity="1" >Night.</text><text x="88" y="700" font-family="Inter" font-size="40" font-weight="500" fill="#fff" letter-spacing="-0.40" text-anchor="start" opacity="0.75" >Solder it. Code it. Race it. Keep it.</text>
+<text x="88" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="start" opacity="1" >SUN 29 NOV · 6:00 PM</text>
+<text x="1512" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="end" opacity="0.7" >ROBOTICS CLUB</text>
+<line x1="88" y1="766" x2="1512" y2="766" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<text x="88" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="start" opacity="0.8" >ROBOTICS LAB · COLLEGE OF ENGINEERING</text>
+<text x="1512" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="end" opacity="0.8" >FREE · KITS PROVIDED</text>
+</svg>

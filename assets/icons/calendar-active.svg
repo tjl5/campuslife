@@ -1,0 +1,38 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>My events (selected)</title>
+  <defs>
+    <clipPath id="calendar-w1"><circle cx="11.36" cy="25.56" r="14.2"/></clipPath>
+    <clipPath id="calendar-w2"><circle cx="49.7" cy="21.3" r="14.2"/></clipPath>
+    <clipPath id="calendar-w3"><circle cx="92.3" cy="21.3" r="14.2"/></clipPath>
+    <clipPath id="calendar-w4"><circle cx="7.1" cy="59.17" r="14.2"/></clipPath>
+    <clipPath id="calendar-w5"><circle cx="49.7" cy="59.17" r="14.2"/></clipPath>
+    <clipPath id="calendar-w6"><circle cx="134.9" cy="59.17" r="14.2"/></clipPath>
+    <clipPath id="calendar-w7"><circle cx="7.1" cy="97.03" r="14.2"/></clipPath>
+    <clipPath id="calendar-w8"><circle cx="92.3" cy="97.03" r="14.2"/></clipPath>
+    <clipPath id="calendar-w9"><circle cx="134.9" cy="97.03" r="14.2"/></clipPath>
+    <clipPath id="calendar-w10"><circle cx="49.7" cy="134.9" r="14.2"/></clipPath>
+    <clipPath id="calendar-w11"><circle cx="92.3" cy="134.9" r="14.2"/></clipPath>
+    <clipPath id="calendar-w12"><circle cx="130.64" cy="130.64" r="14.2"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49.7 7.1 L49.7 134.9" stroke="#00BFFF"/>
+    <path d="M92.3 7.1 L92.3 134.9" stroke="#AD54FF"/>
+    <path d="M7.1 59.17 L134.9 59.17" stroke="#AD54FF"/>
+    <path d="M7.1 97.03 L134.9 97.03" stroke="#00BFFF"/>
+    <path d="M7.1 28.4 A7.1 7.1 0 0 1 14.2 21.3 L127.8 21.3 A7.1 7.1 0 0 1 134.9 28.4 L134.9 127.8 A7.1 7.1 0 0 1 127.8 134.9" stroke="#FF3A00"/>
+    <path d="M14.2 21.3 A7.1 7.1 0 0 0 7.1 28.4 L7.1 127.8 A7.1 7.1 0 0 0 14.2 134.9 L127.8 134.9 A7.1 7.1 0 0 0 134.9 127.8" stroke="#00D37C"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M14.2 21.3 A7.1 7.1 0 0 0 7.1 28.4 L7.1 127.8 A7.1 7.1 0 0 0 14.2 134.9 L127.8 134.9 A7.1 7.1 0 0 0 134.9 127.8" stroke="#00D37C" clip-path="url(#calendar-w1)"/>
+    <path d="M7.1 28.4 A7.1 7.1 0 0 1 14.2 21.3 L127.8 21.3 A7.1 7.1 0 0 1 134.9 28.4 L134.9 127.8 A7.1 7.1 0 0 1 127.8 134.9" stroke="#FF3A00" clip-path="url(#calendar-w2)"/>
+    <path d="M92.3 7.1 L92.3 134.9" stroke="#AD54FF" clip-path="url(#calendar-w3)"/>
+    <path d="M7.1 59.17 L134.9 59.17" stroke="#AD54FF" clip-path="url(#calendar-w4)"/>
+    <path d="M49.7 7.1 L49.7 134.9" stroke="#00BFFF" clip-path="url(#calendar-w5)"/>
+    <path d="M7.1 28.4 A7.1 7.1 0 0 1 14.2 21.3 L127.8 21.3 A7.1 7.1 0 0 1 134.9 28.4 L134.9 127.8 A7.1 7.1 0 0 1 127.8 134.9" stroke="#FF3A00" clip-path="url(#calendar-w6)"/>
+    <path d="M14.2 21.3 A7.1 7.1 0 0 0 7.1 28.4 L7.1 127.8 A7.1 7.1 0 0 0 14.2 134.9 L127.8 134.9 A7.1 7.1 0 0 0 134.9 127.8" stroke="#00D37C" clip-path="url(#calendar-w7)"/>
+    <path d="M92.3 7.1 L92.3 134.9" stroke="#AD54FF" clip-path="url(#calendar-w8)"/>
+    <path d="M7.1 97.03 L134.9 97.03" stroke="#00BFFF" clip-path="url(#calendar-w9)"/>
+    <path d="M49.7 7.1 L49.7 134.9" stroke="#00BFFF" clip-path="url(#calendar-w10)"/>
+    <path d="M14.2 21.3 A7.1 7.1 0 0 0 7.1 28.4 L7.1 127.8 A7.1 7.1 0 0 0 14.2 134.9 L127.8 134.9 A7.1 7.1 0 0 0 134.9 127.8" stroke="#00D37C" clip-path="url(#calendar-w11)"/>
+    <path d="M7.1 28.4 A7.1 7.1 0 0 1 14.2 21.3 L127.8 21.3 A7.1 7.1 0 0 1 134.9 28.4 L134.9 127.8 A7.1 7.1 0 0 1 127.8 134.9" stroke="#FF3A00" clip-path="url(#calendar-w12)"/>
+  </g>
+</svg>

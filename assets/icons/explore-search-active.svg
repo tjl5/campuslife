@@ -1,0 +1,18 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Explore (search) (selected)</title>
+  <defs>
+    <clipPath id="explore-search-w1"><circle cx="7.1" cy="56.8" r="14.2"/></clipPath>
+    <clipPath id="explore-search-w2"><circle cx="106.5" cy="56.8" r="14.2"/></clipPath>
+    <clipPath id="explore-search-w3"><circle cx="91.94" cy="91.94" r="15.62"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M91.94 91.94 L131.35 131.35" stroke="#AD54FF"/>
+    <path d="M28.4 56.8 A28.4 28.4 0 0 1 56.8 28.4" stroke="#00BFFF"/>
+    <path d="M7.1 56.8 A49.7 49.7 0 0 1 106.5 56.8" stroke="#FF3A00"/>
+    <path d="M106.5 56.8 A49.7 49.7 0 0 1 7.1 56.8" stroke="#00D37C"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M106.5 56.8 A49.7 49.7 0 0 1 7.1 56.8" stroke="#00D37C" clip-path="url(#explore-search-w1)"/>
+    <path d="M7.1 56.8 A49.7 49.7 0 0 1 106.5 56.8" stroke="#FF3A00" clip-path="url(#explore-search-w2)"/>
+    <path d="M106.5 56.8 A49.7 49.7 0 0 1 7.1 56.8" stroke="#00D37C" clip-path="url(#explore-search-w3)"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Explore (selected)</title>
+  <defs>
+    <clipPath id="explore-w1"><circle cx="7.1" cy="71" r="14.2"/></clipPath>
+    <clipPath id="explore-w2"><circle cx="134.9" cy="71" r="14.2"/></clipPath>
+    <clipPath id="explore-w3"><circle cx="83.55" cy="83.55" r="12.78"/></clipPath>
+    <clipPath id="explore-w4"><circle cx="58.45" cy="58.45" r="12.78"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.1 71 A63.9 63.9 0 0 1 134.9 71" stroke="#FF3A00"/>
+    <path d="M134.9 71 A63.9 63.9 0 0 1 7.1 71" stroke="#00D37C"/>
+    <path d="M58.45 58.45 L101.12 40.88 L83.55 83.55" stroke="#AD54FF"/>
+    <path d="M83.55 83.55 L40.88 101.12 L58.45 58.45" stroke="#00BFFF"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M134.9 71 A63.9 63.9 0 0 1 7.1 71" stroke="#00D37C" clip-path="url(#explore-w1)"/>
+    <path d="M7.1 71 A63.9 63.9 0 0 1 134.9 71" stroke="#FF3A00" clip-path="url(#explore-w2)"/>
+    <path d="M58.45 58.45 L101.12 40.88 L83.55 83.55" stroke="#AD54FF" clip-path="url(#explore-w3)"/>
+    <path d="M83.55 83.55 L40.88 101.12 L58.45 58.45" stroke="#00BFFF" clip-path="url(#explore-w4)"/>
+  </g>
+</svg>

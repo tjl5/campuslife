@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#1A0F1F"/>
+<text x="1512" y="560" font-family="IBM Plex Sans Arabic" font-size="400" font-weight="700" fill="#FF52D9" letter-spacing="0.00" text-anchor="end" opacity="1" >تراث</text><text x="88" y="330" font-family="Inter Display" font-size="120" font-weight="800" fill="#fff" letter-spacing="-4.20" text-anchor="start" opacity="1" >Youth</text><text x="88" y="450" font-family="Inter Display" font-size="120" font-weight="800" fill="#fff" letter-spacing="-4.20" text-anchor="start" opacity="1" >Heritage</text><text x="88" y="570" font-family="Inter Display" font-size="120" font-weight="800" fill="#fff" letter-spacing="-4.20" text-anchor="start" opacity="0.45" >Forum</text><text x="88" y="660" font-family="Inter" font-size="32" font-weight="500" fill="#fff" letter-spacing="0.00" text-anchor="start" opacity="0.7" >Pearling songs · Sadu weaving · Palm-frond crafts</text>
+<text x="88" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="start" opacity="1" >THU 3 DEC · 4:00 PM</text>
+<text x="1512" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="end" opacity="0.7" >3RD EDITION</text>
+<line x1="88" y1="766" x2="1512" y2="766" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<text x="88" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="start" opacity="0.8" >MAIN AUDITORIUM · SAKHIR</text>
+<text x="1512" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="end" opacity="0.8" >UNIVERSITY OF BAHRAIN</text>
+</svg>

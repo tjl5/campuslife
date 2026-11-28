@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#000000"/>
+<ellipse cx="1180" cy="420" rx="330" ry="120" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" transform="rotate(-18 1180 420)"/><circle cx="1180" cy="420" r="70" fill="none" stroke="#fff" stroke-width="3"/><circle cx="1478" cy="318" r="14" fill="#00BFFF"/><text x="82" y="330" font-family="Inter Display" font-size="180" font-weight="900" fill="#fff" letter-spacing="-6.30" text-anchor="start" opacity="1" >Space</text><text x="82" y="510" font-family="Inter Display" font-size="180" font-weight="900" fill="#fff" letter-spacing="-6.30" text-anchor="start" opacity="1" >Apps.</text><text x="88" y="610" font-family="Inter" font-size="36" font-weight="600" fill="#fff" letter-spacing="-0.36" text-anchor="start" opacity="0.75" >NASA Space Apps Challenge 2026 · Bahrain</text>
+<text x="88" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="start" opacity="1" >SAT 14 – SUN 15 NOV</text>
+<text x="1512" y="98" font-family="Inter" font-size="26" font-weight="600" fill="#fff" letter-spacing="2.08" text-anchor="end" opacity="0.7" >BAHRAIN SPACE AGENCY</text>
+<line x1="88" y1="766" x2="1512" y2="766" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<text x="88" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="start" opacity="0.8" >COLLEGE OF IT · SAKHIR</text>
+<text x="1512" y="812" font-family="Inter" font-size="24" font-weight="600" fill="#fff" letter-spacing="1.92" text-anchor="end" opacity="0.8" >48-HOUR HACKATHON</text>
+</svg>

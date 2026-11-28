@@ -1,0 +1,122 @@
+[
+  {
+    "id": "robotics-club",
+    "name": "UoB Robotics Club",
+    "nameAr": "نادي الروبوتات",
+    "category": "tech",
+    "emoji": "🤖",
+    "joinPolicy": "open",
+    "members": 86,
+    "rating": {
+      "average": 4.8,
+      "count": 34
+    },
+    "rank": 1,
+    "trend": "up",
+    "demoMembership": "member",
+    "demoRole": "Member",
+    "description": "We build robots, enter competitions and run beginner build nights every month.",
+    "coordinator": "Dr. Ali Hasan",
+    "meets": "Sundays 6 PM, Robotics Lab"
+  },
+  {
+    "id": "volunteering-club",
+    "name": "UoB Volunteering Club",
+    "nameAr": "نادي التطوع",
+    "category": "volunteering",
+    "emoji": "🤝",
+    "joinPolicy": "open",
+    "members": 142,
+    "rating": {
+      "average": 4.7,
+      "count": 51
+    },
+    "rank": 2,
+    "trend": "same",
+    "demoMembership": "member",
+    "demoRole": "Officer",
+    "description": "Beach clean-ups, food drives and community visits, with every hour logged for your transcript.",
+    "coordinator": "Ms. Fatima Ebrahim",
+    "meets": "Saturday mornings"
+  },
+  {
+    "id": "student-council",
+    "name": "Student Council",
+    "nameAr": "مجلس الطلبة",
+    "category": "clubs-social",
+    "emoji": "🎉",
+    "joinPolicy": "approval",
+    "members": 40,
+    "rating": {
+      "average": 4.4,
+      "count": 22
+    },
+    "rank": 4,
+    "trend": "up",
+    "demoMembership": null,
+    "demoRole": null,
+    "description": "The elected voice of UoB students. The Social Committee runs game nights, trips and welcome events.",
+    "coordinator": "Deanship of Student Affairs",
+    "meets": "Wednesdays 1 PM"
+  },
+  {
+    "id": "entrepreneurship-club",
+    "name": "Entrepreneurship Club",
+    "nameAr": "نادي ريادة الأعمال",
+    "category": "business",
+    "emoji": "🚀",
+    "joinPolicy": "open",
+    "members": 97,
+    "rating": {
+      "average": 4.5,
+      "count": 29
+    },
+    "rank": 3,
+    "trend": "down",
+    "demoMembership": null,
+    "demoRole": null,
+    "description": "Startup talks, pitch practice and the UoB edition of Startup Weekend.",
+    "coordinator": "Dr. Noora Al-Sayed",
+    "meets": "Tuesdays 12 PM"
+  },
+  {
+    "id": "heritage-arts-society",
+    "name": "Heritage & Arts Society",
+    "nameAr": "جمعية التراث والفنون",
+    "category": "arts",
+    "emoji": "🎨",
+    "joinPolicy": "open",
+    "members": 64,
+    "rating": {
+      "average": 4.6,
+      "count": 18
+    },
+    "rank": 5,
+    "trend": "up",
+    "demoMembership": null,
+    "demoRole": null,
+    "description": "Calligraphy, sadu weaving, oud nights and the Youth Heritage Forum.",
+    "coordinator": "Dr. Maryam Al-Jishi",
+    "meets": "Mondays 4 PM"
+  },
+  {
+    "id": "futsal-club",
+    "name": "Futsal & Sports Club",
+    "nameAr": "نادي كرة الصالات والرياضة",
+    "category": "sports",
+    "emoji": "⚽",
+    "joinPolicy": "approval",
+    "members": 120,
+    "rating": {
+      "average": 4.3,
+      "count": 40
+    },
+    "rank": 6,
+    "trend": "same",
+    "demoMembership": "requested",
+    "demoRole": null,
+    "description": "Weekly futsal, inter-college tournaments and Bahrain Sports Day volunteers.",
+    "coordinator": "Mr. Yusuf Abdulla",
+    "meets": "Thursdays 8 PM, Sports Hall"
+  }
+]

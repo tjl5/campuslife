@@ -1,0 +1,1155 @@
+[
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": "robotics-club",
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Hussain Al-Aali",
+      "role": "Robotics Club President"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Experience level",
+        "kind": "chips",
+        "options": [
+          "None",
+          "Some",
+          "Lots"
+        ],
+        "required": true
+      },
+      {
+        "label": "Partner's name",
+        "kind": "text",
+        "required": false
+      }
+    ],
+    "rating": {
+      "average": 4.9,
+      "count": 21,
+      "note": "Last semester"
+    },
+    "demoState": "registered",
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": null,
+    "sample": true,
+    "id": "build-a-bot-night",
+    "title": "Build-a-Bot Night",
+    "titleFull": "Build-a-Bot Night",
+    "titleAr": "ليلة بناء الروبوت",
+    "topic": "tech",
+    "type": "workshop",
+    "date": "2026-11-29",
+    "start": "18:00",
+    "end": "20:30",
+    "venue": "Robotics Lab, College of Engineering",
+    "building": "College of Engineering",
+    "organizer": "UoB Robotics Club",
+    "seatsTotal": 30,
+    "seatsTaken": 24,
+    "registrationCloses": "2026-11-29T16:00",
+    "shortDescription": "Solder, code and race your first line-following robot in one night.",
+    "description": "No experience needed. In pairs, you'll assemble a small line-following robot from a kit, solder its sensors and program it in simple Arduino code, with club members helping at every table.\n\nThe night ends with a race on the club's track. The fastest pair wins club hoodies, and everyone takes their robot home.",
+    "agenda": [
+      {
+        "time": "18:00",
+        "item": "Welcome and safety"
+      },
+      {
+        "time": "18:15",
+        "item": "Build"
+      },
+      {
+        "time": "19:15",
+        "item": "Code"
+      },
+      {
+        "time": "20:00",
+        "item": "Track race"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "ar",
+    "audience": [
+      "all",
+      "staff"
+    ],
+    "perks": [
+      "certificate",
+      "volunteer-hours",
+      "food"
+    ],
+    "volunteerHours": 2,
+    "speaker": {
+      "name": "Blood bank medical team",
+      "role": "Hospital blood bank"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Preferred time slot",
+        "kind": "chips",
+        "options": [
+          "9–10",
+          "10–11",
+          "11–12"
+        ],
+        "required": true
+      },
+      {
+        "label": "Eligibility",
+        "kind": "checklist",
+        "options": [
+          "I am 18 or older",
+          "I weigh 50 kg or more",
+          "I haven't donated in the last 3 months",
+          "I feel well today"
+        ],
+        "required": true
+      },
+      {
+        "label": "Blood type",
+        "kind": "chips",
+        "options": [
+          "A+",
+          "A−",
+          "B+",
+          "B−",
+          "AB+",
+          "AB−",
+          "O+",
+          "O−",
+          "Not sure"
+        ],
+        "required": false
+      }
+    ],
+    "rating": {
+      "average": 4.7,
+      "count": 52,
+      "note": "Last year's drive"
+    },
+    "demoState": "waitlist",
+    "waitlistPosition": 3,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/university-of-bahrains-a-drop-of-your-blood-is-a-shield-for-the-nation-campaign-collects-60-units-of-blood-in-two-hours/",
+    "sample": false,
+    "id": "blood-donation-drive",
+    "title": "Blood Donation Drive",
+    "titleFull": "A Drop of Your Blood Is a Shield for the Nation",
+    "titleAr": "حملة التبرع بالدم: قطرة من دمك درع للوطن",
+    "topic": "volunteering",
+    "type": "volunteering",
+    "date": "2026-12-01",
+    "start": "09:00",
+    "end": "12:00",
+    "venue": "Student Activities Hall",
+    "building": "Student Activities Hall",
+    "organizer": "Deanship of Student Affairs",
+    "seatsTotal": 60,
+    "seatsTaken": 60,
+    "registrationCloses": "2026-11-30T23:59",
+    "shortDescription": "Give 20 minutes, help save up to three lives.",
+    "description": "The university's annual blood drive is back. A medical team checks your blood pressure and haemoglobin first, and the donation itself takes about 10 minutes. Last year the campaign collected 60 units in just two hours.\n\nEat a proper breakfast, drink plenty of water and bring your CPR card. If you are not eligible on the day, you can still help by sharing the drive with friends.",
+    "agenda": [
+      {
+        "time": "09:00",
+        "item": "Check-in"
+      },
+      {
+        "time": "09:15",
+        "item": "Health screening"
+      },
+      {
+        "time": "09:30",
+        "item": "Donations in 15-minute slots"
+      },
+      {
+        "time": "12:00",
+        "item": "Close"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": "student-council",
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": null,
+    "organizerQuestion": "Favourite game?",
+    "extraFields": [],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": null,
+    "sample": true,
+    "id": "board-games-karak-night",
+    "title": "Board Games & Karak Night",
+    "titleFull": "Board Games & Karak Night",
+    "titleAr": "ليلة ألعاب الطاولة والكرك",
+    "topic": "clubs-social",
+    "type": "performance",
+    "date": "2026-12-02",
+    "start": "18:30",
+    "end": "21:30",
+    "venue": "Student Activities Hall",
+    "building": "Student Activities Hall",
+    "organizer": "Student Council, Social Committee",
+    "seatsTotal": 60,
+    "seatsTaken": 47,
+    "registrationCloses": "2026-12-02T16:00",
+    "shortDescription": "Karak, Carrom and Codenames, and maybe a few new friends.",
+    "description": "Take a break before finals. Pick a table, from Carrom and Baloot to Codenames and Uno, and play with whoever sits down. Council members teach every game, so you don't need to know the rules.\n\nCome alone or bring friends: the tables are mixed on purpose, so it's an easy way to meet people outside your major.",
+    "agenda": [
+      {
+        "time": "18:30",
+        "item": "Doors open"
+      },
+      {
+        "time": "19:00",
+        "item": "Free play"
+      },
+      {
+        "time": "20:30",
+        "item": "Carrom mini-tournament"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": "heritage-arts-society",
+    "cost": 0,
+    "costNote": null,
+    "language": "ar",
+    "audience": [
+      "all",
+      "public"
+    ],
+    "perks": [
+      "certificate",
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Heritage experts and youth speakers",
+      "role": "Panel"
+    },
+    "organizerQuestion": "Which tradition would you like to learn more about?",
+    "extraFields": [],
+    "rating": {
+      "average": 4.5,
+      "count": 38,
+      "note": "2nd edition"
+    },
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%85%D9%86-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8/?lang=ar",
+    "sample": false,
+    "id": "youth-heritage-forum",
+    "title": "Youth Heritage Forum",
+    "titleFull": "3rd Youth Forum for Intangible Cultural Heritage",
+    "titleAr": "الملتقى الثالث للشباب للتراث الثقافي غير المادي",
+    "topic": "arts",
+    "type": "conference",
+    "date": "2026-12-03",
+    "start": "16:00",
+    "end": "19:00",
+    "venue": "Main Auditorium",
+    "building": "Main Auditorium",
+    "organizer": "University of Bahrain with cultural partners",
+    "seatsTotal": 150,
+    "seatsTaken": 150,
+    "registrationCloses": "2026-12-01T23:59",
+    "shortDescription": "Pearling songs, palm-frond crafts and the stories behind them.",
+    "description": "Young Bahrainis present the traditions they want to keep alive, from fijiri pearl-diving songs to sadu weaving and palm-frond crafts. Short talks lead into a panel with heritage experts.\n\nThe evening ends with a hands-on exhibition where local craftspeople demonstrate their work.",
+    "agenda": [
+      {
+        "time": "16:00",
+        "item": "Opening"
+      },
+      {
+        "time": "16:20",
+        "item": "Youth talks"
+      },
+      {
+        "time": "17:30",
+        "item": "Expert panel"
+      },
+      {
+        "time": "18:15",
+        "item": "Craft exhibition"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": "volunteering-club",
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "volunteer-hours",
+      "food"
+    ],
+    "volunteerHours": 3,
+    "speaker": null,
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Need the bus from campus?",
+        "kind": "toggle",
+        "required": true
+      },
+      {
+        "label": "T-shirt size",
+        "kind": "chips",
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "required": true
+      }
+    ],
+    "rating": {
+      "average": 4.8,
+      "count": 64,
+      "note": "Past clean-ups"
+    },
+    "demoState": "registered",
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": {
+      "field": "start",
+      "from": "08:00",
+      "to": "07:30",
+      "reason": "Moved earlier to beat the heat and the tide",
+      "notifiedAt": "2026-11-29T08:10"
+    },
+    "sourceUrl": null,
+    "sample": true,
+    "id": "beach-clean-up",
+    "title": "Beach Clean-up",
+    "titleFull": "Karbabad Beach Clean-up",
+    "titleAr": "حملة تنظيف الشاطئ",
+    "topic": "volunteering",
+    "type": "volunteering",
+    "date": "2026-12-05",
+    "start": "07:30",
+    "end": "10:30",
+    "venue": "Karbabad Beach, near Bahrain Fort (bus from Sakhir Campus 06:50)",
+    "building": "Off campus",
+    "organizer": "UoB Volunteering Club",
+    "seatsTotal": 40,
+    "seatsTaken": 31,
+    "registrationCloses": "2026-12-03T23:59",
+    "shortDescription": "Three hours, one shoreline, three volunteer hours.",
+    "description": "Help clear plastic and fishing nets from Karbabad Beach before the winter tide brings in more. The club provides gloves, bags and grabbers, and you sort what you collect so it can be recycled.\n\nHours are logged automatically when you check in with your QR code, and breakfast is on the club afterwards.",
+    "agenda": [
+      {
+        "time": "07:15",
+        "item": "Check-in and briefing"
+      },
+      {
+        "time": "07:30",
+        "item": "Clean-up in zones"
+      },
+      {
+        "time": "09:45",
+        "item": "Sort and weigh"
+      },
+      {
+        "time": "10:00",
+        "item": "Breakfast"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "certificate",
+      "volunteer-hours"
+    ],
+    "volunteerHours": 3,
+    "speaker": {
+      "name": "Sustainability Committee",
+      "role": "Judging panel"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Team name",
+        "kind": "text",
+        "required": false
+      },
+      {
+        "label": "Team size",
+        "kind": "chips",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "required": true
+      },
+      {
+        "label": "Join a team for me",
+        "kind": "toggle",
+        "required": false
+      }
+    ],
+    "rating": null,
+    "demoState": "registered",
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://share.google/ewSzt8WZYJ7gUJyLf",
+    "sample": false,
+    "id": "sustainability-challenge",
+    "title": "Campus Sustainability Challenge",
+    "titleFull": "Campus Sustainability Challenge",
+    "titleAr": "تحدي استدامة الحرم الجامعي",
+    "topic": "volunteering",
+    "type": "competition",
+    "date": "2026-12-05",
+    "start": "10:00",
+    "end": "13:00",
+    "venue": "Main Courtyard",
+    "building": "Main Courtyard",
+    "organizer": "UoB Sustainability Committee",
+    "seatsTotal": 80,
+    "seatsTaken": 52,
+    "registrationCloses": "2026-12-03T23:59",
+    "shortDescription": "Pitch one idea that makes campus greener. The best one gets built.",
+    "description": "Teams get two hours to design a practical fix for waste, energy or water use on campus, such as smarter recycling points or less air-conditioning waste in empty halls. Each team then pitches in three minutes to a panel from the Sustainability Committee.\n\nThe winning idea is piloted on campus next semester, with the team credited.",
+    "agenda": [
+      {
+        "time": "10:00",
+        "item": "Briefing and campus data"
+      },
+      {
+        "time": "10:30",
+        "item": "Team work"
+      },
+      {
+        "time": "11:45",
+        "item": "Three-minute pitches"
+      },
+      {
+        "time": "12:40",
+        "item": "Results"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "ar",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "certificate"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Counselling specialist",
+      "role": "Counselling Unit"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Roughly how many hours a day are you on your phone?",
+        "kind": "chips",
+        "options": [
+          "<2",
+          "2–4",
+          "4–6",
+          "6+"
+        ],
+        "required": false
+      }
+    ],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5/?lang=ar",
+    "sample": false,
+    "id": "digital-addiction-grades",
+    "title": "Digital Addiction & Your Grades",
+    "titleFull": "Lecture on Digital Addiction and Academic Achievement",
+    "titleAr": "الإدمان الرقمي وتأثيره على التحصيل الدراسي",
+    "topic": "wellbeing",
+    "type": "seminar",
+    "date": "2026-12-08",
+    "start": "12:00",
+    "end": "13:15",
+    "venue": "Lecture Hall 2",
+    "building": "Lecture Halls",
+    "organizer": "Deanship of Student Affairs, Counselling Unit",
+    "seatsTotal": 120,
+    "seatsTaken": 61,
+    "registrationCloses": "2026-12-07T23:59",
+    "shortDescription": "Your screen time vs. your GPA, and a 7-day reset that works.",
+    "description": "How much of your study time does your phone take? A counselling specialist explains how notifications and endless scrolling break focus, and what research says about the effect on grades.\n\nYou'll leave with a simple seven-day plan to cut screen time during exam season, just in time for finals.",
+    "agenda": [
+      {
+        "time": "12:00",
+        "item": "Welcome"
+      },
+      {
+        "time": "12:10",
+        "item": "Talk"
+      },
+      {
+        "time": "12:50",
+        "item": "Seven-day reset plan"
+      },
+      {
+        "time": "13:00",
+        "item": "Q&A"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "College of Engineering",
+      "College of Business Administration"
+    ],
+    "perks": [
+      "certificate",
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Alba engineers and HR team",
+      "role": "Aluminium Bahrain"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "I'll wear closed shoes and long trousers",
+        "kind": "checkbox",
+        "required": true
+      },
+      {
+        "label": "Emergency contact number",
+        "kind": "phone",
+        "required": true
+      }
+    ],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": null,
+    "sample": false,
+    "id": "alba-field-visit",
+    "title": "Field Visit to Alba",
+    "titleFull": "Student Visit to Aluminium Bahrain (Alba)",
+    "titleAr": "زيارة طلبة جامعة البحرين لشركة ألبا",
+    "topic": "career",
+    "type": "trip",
+    "date": "2026-12-09",
+    "start": "08:30",
+    "end": "13:00",
+    "venue": "Alba, Askar (bus from Sakhir Campus main gate 08:30)",
+    "building": "Off campus",
+    "organizer": "Career Guidance Office with Alba",
+    "seatsTotal": 45,
+    "seatsTaken": 36,
+    "registrationCloses": "2026-12-07T23:59",
+    "shortDescription": "Walk the potlines of one of the world's largest aluminium smelters.",
+    "description": "Go behind the gates of Alba, one of the largest single-site aluminium smelters in the world. After a safety briefing, engineers guide you through the potlines and casthouse and explain how the plant runs 24/7.\n\nThe visit ends with lunch and a Q&A with HR about internships and graduate programmes. Wear closed shoes and long trousers; safety gear is provided.",
+    "agenda": [
+      {
+        "time": "08:30",
+        "item": "Bus departs"
+      },
+      {
+        "time": "09:15",
+        "item": "Safety briefing"
+      },
+      {
+        "time": "09:45",
+        "item": "Plant tour"
+      },
+      {
+        "time": "11:45",
+        "item": "Lunch"
+      },
+      {
+        "time": "12:15",
+        "item": "Careers Q&A"
+      },
+      {
+        "time": "13:00",
+        "item": "Bus returns"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "ar",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "certificate",
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Clinical psychologist",
+      "role": "Counselling Unit"
+    },
+    "organizerQuestion": "Anonymous question for the speaker (optional)",
+    "extraFields": [],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9-%D8%A5%D8%B1%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A8/?lang=ar",
+    "sample": false,
+    "id": "mental-health-will-choice",
+    "title": "Mental Health: Will & Choice",
+    "titleFull": "Mental Health: Will and Choice",
+    "titleAr": "الصحة النفسية: إرادة واختيار",
+    "topic": "wellbeing",
+    "type": "seminar",
+    "date": "2026-12-10",
+    "start": "12:00",
+    "end": "13:30",
+    "venue": "Lecture Hall 1",
+    "building": "Lecture Halls",
+    "organizer": "Deanship of Student Affairs, Counselling Unit",
+    "seatsTotal": 150,
+    "seatsTaken": 88,
+    "registrationCloses": "2026-12-09T23:59",
+    "shortDescription": "Small daily choices that keep exam stress from taking over.",
+    "description": "Finals are close. A clinical psychologist talks about how sleep, routine and small daily choices protect your mental health under pressure, and how to tell normal stress from something more.\n\nYou'll also learn how to book a free, confidential session with the university's counselling unit.",
+    "agenda": [
+      {
+        "time": "12:00",
+        "item": "Welcome"
+      },
+      {
+        "time": "12:10",
+        "item": "Talk"
+      },
+      {
+        "time": "12:50",
+        "item": "Practical tools"
+      },
+      {
+        "time": "13:10",
+        "item": "Anonymous Q&A"
+      }
+    ]
+  },
+  {
+    "endDate": "2026-12-12",
+    "format": "in-person",
+    "organizerClubId": "entrepreneurship-club",
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "certificate",
+      "food"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Startup Bahrain mentors",
+      "role": "Mentors and judges"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Your role",
+        "kind": "chips",
+        "options": [
+          "Idea",
+          "Design",
+          "Code",
+          "Business"
+        ],
+        "required": true
+      },
+      {
+        "label": "I have an idea to pitch",
+        "kind": "toggle",
+        "required": false
+      },
+      {
+        "label": "Idea title",
+        "kind": "text",
+        "required": false,
+        "showIf": "I have an idea to pitch"
+      }
+    ],
+    "rating": {
+      "average": 4.6,
+      "count": 32,
+      "note": "Last year's edition"
+    },
+    "demoState": "saved",
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": null,
+    "sample": false,
+    "id": "startup-weekend",
+    "title": "Startup Weekend: UoB Edition",
+    "titleFull": "Startup Weekend: UoB Edition",
+    "titleAr": "ستارت أب ويكند: نسخة جامعة البحرين",
+    "topic": "business",
+    "type": "competition",
+    "date": "2026-12-10",
+    "start": "16:00",
+    "end": "18:00",
+    "venue": "Business Incubator Centre",
+    "building": "College of Business Administration",
+    "organizer": "College of Business Administration with Startup Bahrain",
+    "seatsTotal": 60,
+    "seatsTaken": 56,
+    "registrationCloses": "2026-12-09T23:59",
+    "shortDescription": "54 hours, one idea, real investors in the room.",
+    "description": "Pitch an idea on Thursday night, form a team and build a working prototype with mentors from Bahrain's startup scene. No business background needed: teams need designers, coders and storytellers too.\n\nOn Saturday, teams pitch to a panel of founders and investors, and the top three win cash prizes (BD 1,500 in total) and incubation support.",
+    "agenda": [
+      {
+        "time": "Thu 16:00",
+        "item": "Kick-off and one-minute pitches"
+      },
+      {
+        "time": "Thu 19:00",
+        "item": "Teams form"
+      },
+      {
+        "time": "Fri 14:00",
+        "item": "Build with mentors (until 22:00)"
+      },
+      {
+        "time": "Sat 15:00",
+        "item": "Final pitches"
+      },
+      {
+        "time": "Sat 17:30",
+        "item": "Awards"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": "Free for UoB students (BD 150 for external attendees)",
+    "language": "en",
+    "audience": [
+      "postgraduate",
+      "public"
+    ],
+    "perks": [
+      "certificate"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Invited keynote speakers",
+      "role": "Industry and academia"
+    },
+    "organizerQuestion": null,
+    "extraFields": [],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://icsibf.uob.edu.bh/",
+    "sample": false,
+    "id": "icsibf-2026",
+    "title": "ICSIBF 2026",
+    "titleFull": "6th International Conference on Sustainable Islamic Business & Finance",
+    "titleAr": "المؤتمر الدولي السادس للأعمال والتمويل الإسلامي المستدام",
+    "topic": "business",
+    "type": "conference",
+    "date": "2026-12-14",
+    "start": "09:00",
+    "end": "17:00",
+    "venue": "College of Business Administration",
+    "building": "College of Business Administration",
+    "organizer": "College of Business Administration, UoB",
+    "seatsTotal": 120,
+    "seatsTaken": 120,
+    "registrationCloses": "2026-11-25T23:59",
+    "shortDescription": "Where Islamic finance meets ESG and green sukuk.",
+    "description": "Researchers, bankers and regulators from across the region present new work on sustainable Islamic finance, including green sukuk, ESG investing and fintech.\n\nStudent registration is now closed, but the keynote will be streamed on the College of Business channel.",
+    "agenda": [
+      {
+        "time": "09:00",
+        "item": "Opening"
+      },
+      {
+        "time": "10:00",
+        "item": "Keynote"
+      },
+      {
+        "time": "11:30",
+        "item": "Paper sessions"
+      },
+      {
+        "time": "15:00",
+        "item": "Panel"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "hybrid",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": "Free for UoB students",
+    "language": "en",
+    "audience": [
+      "all",
+      "postgraduate",
+      "public"
+    ],
+    "perks": [
+      "certificate"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Invited keynote speaker",
+      "role": "To be announced"
+    },
+    "organizerQuestion": null,
+    "extraFields": [
+      {
+        "label": "Sessions of interest",
+        "kind": "chips-multi",
+        "options": [
+          "AI",
+          "Security",
+          "Data",
+          "Networks"
+        ],
+        "required": false
+      }
+    ],
+    "rating": null,
+    "demoState": null,
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/featuring-88-research-papers-from-23-countries-university-of-bahrain-hosts-9th-international-conference-on-innovation-and-intelligence-in-informatics-computing-and-technology/",
+    "sample": false,
+    "id": "iciict-2026",
+    "title": "ICIICT 2026",
+    "titleFull": "9th International Conference on Innovation and Intelligence in Informatics, Computing and Technology",
+    "titleAr": "المؤتمر الدولي التاسع للابتكار والذكاء في المعلوماتية والحوسبة والتقنيات",
+    "topic": "tech",
+    "type": "conference",
+    "date": "2026-12-20",
+    "start": "09:00",
+    "end": "16:00",
+    "venue": "College of IT",
+    "building": "College of IT",
+    "organizer": "College of Information Technology, UoB",
+    "seatsTotal": 200,
+    "seatsTaken": 192,
+    "registrationCloses": "2026-12-17T23:59",
+    "shortDescription": "88 papers from 23 countries, free for UoB students.",
+    "description": "UoB's flagship IT conference returns for its ninth year, with 88 research papers from 23 countries on AI, cybersecurity, data science and smart systems.\n\nStudents can attend any session and the poster hall, a good way to find a senior-project topic or a supervisor.",
+    "agenda": [
+      {
+        "time": "09:00",
+        "item": "Opening"
+      },
+      {
+        "time": "09:30",
+        "item": "Keynote"
+      },
+      {
+        "time": "11:00",
+        "item": "Parallel paper sessions"
+      },
+      {
+        "time": "13:00",
+        "item": "Lunch"
+      },
+      {
+        "time": "14:00",
+        "item": "Poster session"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "ar",
+    "audience": [
+      "all",
+      "public"
+    ],
+    "perks": [
+      "certificate"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "H.E. Liu Jun",
+      "role": "Ambassador of China to Bahrain"
+    },
+    "organizerQuestion": null,
+    "extraFields": [],
+    "rating": {
+      "average": 4.6,
+      "count": 28
+    },
+    "demoState": "attended",
+    "waitlistPosition": null,
+    "myRating": null,
+    "change": null,
+    "sourceUrl": null,
+    "sample": false,
+    "id": "china-youth-forum",
+    "title": "China in the Eyes of Youth",
+    "titleFull": "China in the Eyes of Youth: The First Youth Forum 2026",
+    "titleAr": "الصين في عيون الشباب: الملتقى الشبابي الأول",
+    "topic": "arts",
+    "type": "conference",
+    "date": "2026-11-25",
+    "start": "18:00",
+    "end": "20:00",
+    "venue": "North Sehla Youth Empowerment Center",
+    "building": "Off campus",
+    "organizer": "Confucius Institute at UoB with the Embassy of China and the Ministry of Youth Affairs",
+    "seatsTotal": 100,
+    "seatsTaken": 90,
+    "registrationCloses": "2026-11-24T23:59",
+    "shortDescription": "Young Bahrainis share what studying, trading and travelling in China taught them.",
+    "description": "Young Bahrainis who have studied, worked or travelled in China shared real stories about education, business and culture in a moderated panel. The Chinese Ambassador opened the evening, which closed with a Chinese-language speech competition.",
+    "agenda": [
+      {
+        "time": "18:00",
+        "item": "Opening"
+      },
+      {
+        "time": "18:20",
+        "item": "Youth stories"
+      },
+      {
+        "time": "19:00",
+        "item": "Panel discussion"
+      },
+      {
+        "time": "19:45",
+        "item": "Speech competition"
+      }
+    ]
+  },
+  {
+    "endDate": "2026-11-15",
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all"
+    ],
+    "perks": [
+      "certificate"
+    ],
+    "volunteerHours": 0,
+    "speaker": {
+      "name": "Bahrain Space Agency team",
+      "role": "Organizers"
+    },
+    "organizerQuestion": null,
+    "extraFields": [],
+    "rating": {
+      "average": 4.8,
+      "count": 47
+    },
+    "demoState": "rated",
+    "waitlistPosition": null,
+    "myRating": 5,
+    "change": null,
+    "sourceUrl": null,
+    "sample": false,
+    "id": "nasa-space-apps",
+    "title": "NASA Space Apps Challenge",
+    "titleFull": "NASA Space Apps Challenge 2026: Bahrain",
+    "titleAr": "هاكاثون ناسا لتطبيقات الفضاء 2026",
+    "topic": "tech",
+    "type": "competition",
+    "date": "2026-11-14",
+    "start": "09:00",
+    "end": "18:00",
+    "venue": "College of IT",
+    "building": "College of IT",
+    "organizer": "Bahrain Space Agency",
+    "seatsTotal": 60,
+    "seatsTaken": 60,
+    "registrationCloses": "2026-11-12T23:59",
+    "shortDescription": "48 hours, NASA's open data and a problem on Earth or in space.",
+    "description": "The 8th Bahrain edition of the world's largest space hackathon. Mixed teams of coders, designers and scientists picked a NASA challenge and built a solution from open satellite data in two days. Top Bahraini teams went on to global judging.",
+    "agenda": [
+      {
+        "time": "Day 1 09:00",
+        "item": "Opening and team formation"
+      },
+      {
+        "time": "Day 1 11:00",
+        "item": "Build"
+      },
+      {
+        "time": "Day 2 14:00",
+        "item": "Submit"
+      },
+      {
+        "time": "Day 2 16:00",
+        "item": "Presentations and awards"
+      }
+    ]
+  },
+  {
+    "endDate": null,
+    "format": "in-person",
+    "organizerClubId": null,
+    "cost": 0,
+    "costNote": null,
+    "language": "en",
+    "audience": [
+      "all",
+      "staff"
+    ],
+    "perks": [
+      "volunteer-hours"
+    ],
+    "volunteerHours": 2,
+    "speaker": null,
+    "organizerQuestion": null,
+    "extraFields": [],
+    "rating": {
+      "average": 4.8,
+      "count": 56
+    },
+    "demoState": "rated",
+    "waitlistPosition": null,
+    "myRating": 4,
+    "change": null,
+    "sourceUrl": "https://www.uob.edu.bh/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D9%86%D8%B8%D9%85-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%86/?lang=ar",
+    "sample": false,
+    "id": "bahrain-sports-day",
+    "title": "Bahrain Sports Day at UoB",
+    "titleFull": "Bahrain Sports Day at the University of Bahrain",
+    "titleAr": "يوم البحرين الرياضي في جامعة البحرين",
+    "topic": "sports",
+    "type": "tournament",
+    "date": "2026-02-12",
+    "start": "08:00",
+    "end": "12:00",
+    "venue": "Sports grounds, Sakhir Campus",
+    "building": "Sports Complex",
+    "organizer": "Deanship of Student Affairs, Sports Unit",
+    "seatsTotal": 400,
+    "seatsTaken": 300,
+    "registrationCloses": "2026-02-11T23:59",
+    "shortDescription": "Walk, compete and cheer on campus with students and staff.",
+    "description": "UoB marked Bahrain Sports Day with a morning walk, a Strongest Student challenge, gymnastics and taekwondo shows, and a Special Olympics basketball match. The morning ended with a group yoga session on the field.",
+    "agenda": [
+      {
+        "time": "08:00",
+        "item": "Registration and health checks"
+      },
+      {
+        "time": "08:30",
+        "item": "Campus walk"
+      },
+      {
+        "time": "09:30",
+        "item": "Strongest Student challenge"
+      },
+      {
+        "time": "10:30",
+        "item": "Shows and matches"
+      },
+      {
+        "time": "11:30",
+        "item": "Yoga"
+      }
+    ]
+  }
+]

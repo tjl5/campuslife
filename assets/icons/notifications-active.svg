@@ -1,0 +1,25 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Notifications (selected)</title>
+  <defs>
+    <clipPath id="notifications-w1"><circle cx="71" cy="26.27" r="14.2"/></clipPath>
+    <clipPath id="notifications-w2"><circle cx="35.5" cy="69.58" r="14.2"/></clipPath>
+    <clipPath id="notifications-w3"><circle cx="106.5" cy="69.58" r="14.2"/></clipPath>
+    <clipPath id="notifications-w4"><circle cx="22.72" cy="110.05" r="18.46"/></clipPath>
+    <clipPath id="notifications-w5"><circle cx="119.28" cy="110.05" r="18.46"/></clipPath>
+    <clipPath id="notifications-w6"><circle cx="71" cy="116.44" r="17.04"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M71 7.1 L71 26.27" stroke="#AD54FF"/>
+    <path d="M63.9 122.83 A7.1 7.1 0 0 0 78.1 122.83 Z" stroke="#FF52D9"/>
+    <path d="M35.5 69.58 L106.5 69.58" stroke="#00BFFF"/>
+    <path d="M22.72 110.05 C32.66 101.53 35.5 90.17 35.5 74.55 L35.5 64.61 C35.5 40.47 51.12 26.27 71 26.27 C90.88 26.27 106.5 40.47 106.5 64.61 L106.5 74.55 C106.5 90.17 109.34 101.53 119.28 110.05" stroke="#FF3A00"/>
+    <path d="M7.1 110.05 L134.9 110.05" stroke="#00D37C"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M22.72 110.05 C32.66 101.53 35.5 90.17 35.5 74.55 L35.5 64.61 C35.5 40.47 51.12 26.27 71 26.27 C90.88 26.27 106.5 40.47 106.5 64.61 L106.5 74.55 C106.5 90.17 109.34 101.53 119.28 110.05" stroke="#FF3A00" clip-path="url(#notifications-w1)"/>
+    <path d="M35.5 69.58 L106.5 69.58" stroke="#00BFFF" clip-path="url(#notifications-w2)"/>
+    <path d="M22.72 110.05 C32.66 101.53 35.5 90.17 35.5 74.55 L35.5 64.61 C35.5 40.47 51.12 26.27 71 26.27 C90.88 26.27 106.5 40.47 106.5 64.61 L106.5 74.55 C106.5 90.17 109.34 101.53 119.28 110.05" stroke="#FF3A00" clip-path="url(#notifications-w3)"/>
+    <path d="M7.1 110.05 L134.9 110.05" stroke="#00D37C" clip-path="url(#notifications-w4)"/>
+    <path d="M7.1 110.05 L134.9 110.05" stroke="#00D37C" clip-path="url(#notifications-w5)"/>
+    <path d="M7.1 110.05 L134.9 110.05" stroke="#00D37C" clip-path="url(#notifications-w6)"/>
+  </g>
+</svg>

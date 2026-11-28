@@ -1,0 +1,20 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Settings (selected)</title>
+  <defs>
+    <clipPath id="settings-w1"><circle cx="113.6" cy="71" r="12.78"/></clipPath>
+    <clipPath id="settings-w2"><circle cx="28.4" cy="71" r="12.78"/></clipPath>
+    <clipPath id="settings-w3"><circle cx="53.96" cy="71" r="11.36"/></clipPath>
+    <clipPath id="settings-w4"><circle cx="88.04" cy="71" r="11.36"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M113.6 71 L113.08 64.34 L126.23 57.74 L119.43 41.32 L105.46 45.96 L96.04 36.54 L100.68 22.57 L84.26 15.77 L77.66 28.92 L64.34 28.92 L57.74 15.77 L41.32 22.57 L45.96 36.54 L36.54 45.96 L22.57 41.32 L15.77 57.74 L28.92 64.34 L28.4 71" stroke="#FF3A00"/>
+    <path d="M28.4 71 L28.92 77.66 L15.77 84.26 L22.57 100.68 L36.54 96.04 L45.96 105.46 L41.32 119.43 L57.74 126.23 L64.34 113.08 L77.66 113.08 L84.26 126.23 L100.68 119.43 L96.04 105.46 L105.46 96.04 L119.43 100.68 L126.23 84.26 L113.08 77.66 L113.6 71" stroke="#00D37C"/>
+    <path d="M53.96 71 A17.04 17.04 0 0 1 88.04 71" stroke="#AD54FF"/>
+    <path d="M88.04 71 A17.04 17.04 0 0 1 53.96 71" stroke="#00BFFF"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M113.6 71 L113.08 64.34 L126.23 57.74 L119.43 41.32 L105.46 45.96 L96.04 36.54 L100.68 22.57 L84.26 15.77 L77.66 28.92 L64.34 28.92 L57.74 15.77 L41.32 22.57 L45.96 36.54 L36.54 45.96 L22.57 41.32 L15.77 57.74 L28.92 64.34 L28.4 71" stroke="#FF3A00" clip-path="url(#settings-w1)"/>
+    <path d="M28.4 71 L28.92 77.66 L15.77 84.26 L22.57 100.68 L36.54 96.04 L45.96 105.46 L41.32 119.43 L57.74 126.23 L64.34 113.08 L77.66 113.08 L84.26 126.23 L100.68 119.43 L96.04 105.46 L105.46 96.04 L119.43 100.68 L126.23 84.26 L113.08 77.66 L113.6 71" stroke="#00D37C" clip-path="url(#settings-w2)"/>
+    <path d="M53.96 71 A17.04 17.04 0 0 1 88.04 71" stroke="#AD54FF" clip-path="url(#settings-w3)"/>
+    <path d="M88.04 71 A17.04 17.04 0 0 1 53.96 71" stroke="#00BFFF" clip-path="url(#settings-w4)"/>
+  </g>
+</svg>
