@@ -1,0 +1,17 @@
+.root {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-size: calc(15px * var(--ts));
+  -webkit-user-select: none;
+  user-select: none;
+  container-type: size;
+}
+.root input,
+.root textarea,
+.root [data-selectable] {
+  -webkit-user-select: text;
+  user-select: text;
+}

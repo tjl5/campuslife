@@ -1,0 +1,160 @@
+.save {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--text2);
+}
+.slimWrap {
+  position: relative;
+  margin: 0 16px 12px;
+}
+.slim {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 92px;
+  padding: 10px 12px 10px 10px;
+  border-radius: 24px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
+  text-align: start;
+  transition: transform 140ms var(--ease);
+}
+[data-compact='true'] .slim {
+  min-height: 72px;
+  padding: 6px 10px 6px 6px;
+}
+[data-compact='true'] .slim :global(.thumb) {
+  width: 56px;
+}
+.slim:active {
+  transform: scale(0.985);
+}
+.slimText {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+  padding-inline-end: 30px;
+}
+.slimTitle {
+  font-size: calc(17px * var(--ts));
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+.slimMeta {
+  font-size: calc(15px * var(--ts));
+  color: var(--text2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-inline-end: 0;
+}
+.slimMeta:last-child {
+  padding-inline-end: 88px;
+}
+.slimSave {
+  position: absolute;
+  top: 2px;
+  inset-inline-end: 4px;
+}
+.slimTag {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-end: 12px;
+  pointer-events: none;
+}
+
+/* carousel card */
+.carCard {
+  flex: 0 0 85%;
+  max-width: 420px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
+  text-align: start;
+}
+.carCover {
+  position: relative;
+  display: block;
+}
+.carChip {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 10px;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-size: calc(15px * var(--ts));
+  font-weight: 600;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(180%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18), inset 0 1px 0 #fff;
+}
+.urgent {
+  background: rgba(255, 149, 0, 0.92);
+  color: #fff;
+}
+.carBody {
+  display: grid;
+  gap: 4px;
+  padding: 14px 18px 16px;
+}
+.carTitle {
+  font-size: calc(17px * var(--ts));
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.carMeta {
+  font-size: calc(15px * var(--ts));
+  color: var(--text2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.changed {
+  color: var(--tag-orange);
+  font-weight: 600;
+}
+.wait {
+  color: var(--tag-purple);
+  font-weight: 600;
+}
+
+/* mini card */
+.mini {
+  flex: 0 0 220px;
+  display: grid;
+  gap: 6px;
+  text-align: start;
+}
+.miniTitle {
+  font-size: calc(15px * var(--ts));
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 4px;
+}
+.miniMeta {
+  font-size: calc(13px * var(--ts));
+  color: var(--text2);
+}

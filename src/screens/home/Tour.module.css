@@ -1,0 +1,131 @@
+.root {
+  position: absolute;
+  inset: 0;
+  z-index: 150;
+  pointer-events: none;
+}
+.blocker {
+  position: absolute;
+  pointer-events: auto;
+}
+.spot {
+  position: absolute;
+  border-radius: 22px;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 9999px rgba(0, 0, 0, 0.62);
+  pointer-events: none;
+}
+.pulse::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 3px solid #fff;
+  animation: pulse 1.4s ease-out infinite;
+}
+@keyframes pulse {
+  from {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.15);
+  }
+}
+[data-reduce-motion='true'] .pulse::after {
+  animation: none;
+}
+.tip {
+  position: absolute;
+  pointer-events: auto;
+  padding: 18px 18px 14px;
+  border-radius: 26px;
+  background: #1c1c1e;
+  color: #fff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+[data-theme='light'] .tip {
+  background: #fff;
+  color: #1d1d1f;
+}
+.arrow {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: inherit;
+  transform: rotate(45deg);
+  border-radius: 3px;
+}
+.arrowUp {
+  top: -7px;
+}
+.arrowDown {
+  bottom: -7px;
+}
+.count {
+  font-size: 15px;
+  font-weight: 600;
+  opacity: 0.6;
+}
+.text {
+  margin: 8px 0 14px;
+  font-size: calc(18px * var(--ts));
+  font-weight: 600;
+  line-height: 1.35;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.skip {
+  height: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  opacity: 0.7;
+}
+.next {
+  background: #f5f5f7 !important;
+  color: #1d1d1f !important;
+  min-width: 96px;
+  height: 42px !important;
+  font-size: 16px !important;
+}
+[data-theme='light'] .next {
+  background: #1d1d1f !important;
+  color: #fff !important;
+}
+.tapHint {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cyan);
+}
+.done {
+  position: absolute;
+  inset: 0;
+  z-index: 160;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+}
+.done h1 {
+  margin: 18px 0 0;
+  font-size: calc(32px * var(--ts));
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+.done p {
+  margin: 0;
+  max-width: 300px;
+  color: var(--text2);
+  font-size: calc(18px * var(--ts));
+  line-height: 1.4;
+}
+.doneBtn {
+  width: min(340px, 80vw);
+  margin-top: 20px;
+}

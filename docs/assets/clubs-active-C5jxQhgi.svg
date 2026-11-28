@@ -1,0 +1,27 @@
+<svg width="142" height="142" viewBox="0 0 142 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>My clubs (selected)</title>
+  <defs>
+    <clipPath id="clubs-w1"><circle cx="40.04" cy="91.45" r="15.62"/></clipPath>
+    <clipPath id="clubs-w2"><circle cx="101.96" cy="91.45" r="15.62"/></clipPath>
+    <clipPath id="clubs-w3"><circle cx="34.08" cy="117.86" r="14.2"/></clipPath>
+    <clipPath id="clubs-w4"><circle cx="107.92" cy="117.86" r="14.2"/></clipPath>
+    <clipPath id="clubs-w5"><circle cx="7.1" cy="117.86" r="17.04"/></clipPath>
+    <clipPath id="clubs-w6"><circle cx="134.9" cy="117.86" r="17.04"/></clipPath>
+  </defs>
+  <g stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.1 117.86 L134.9 117.86" stroke="#00D37C"/>
+    <path d="M7.1 117.86 C7.1 93.72 14.2 84.49 26.98 84.49 C34.79 84.49 40.47 87.33 40.04 91.45" stroke="#00BFFF"/>
+    <path d="M134.9 117.86 C134.9 93.72 127.8 84.49 115.02 84.49 C107.21 84.49 101.53 87.33 101.96 91.45" stroke="#AD54FF"/>
+    <path d="M34.08 117.86 C34.08 86.62 51.12 75.26 71 75.26 C90.88 75.26 107.92 86.62 107.92 117.86" stroke="#FF3A00"/>
+    <path d="M19.88 54.67 A7.1 7.1 0 1 0 34.08 54.67 A7.1 7.1 0 1 0 19.88 54.67 Z" stroke="#FF52D9"/>
+    <path d="M63.9 45.44 A7.1 7.1 0 1 0 78.1 45.44 A7.1 7.1 0 1 0 63.9 45.44 Z" stroke="#FF52D9"/>
+    <path d="M107.92 54.67 A7.1 7.1 0 1 0 122.12 54.67 A7.1 7.1 0 1 0 107.92 54.67 Z" stroke="#FF52D9"/>
+    <!-- weave: the strand on top at each crossing -->
+    <path d="M34.08 117.86 C34.08 86.62 51.12 75.26 71 75.26 C90.88 75.26 107.92 86.62 107.92 117.86" stroke="#FF3A00" clip-path="url(#clubs-w1)"/>
+    <path d="M34.08 117.86 C34.08 86.62 51.12 75.26 71 75.26 C90.88 75.26 107.92 86.62 107.92 117.86" stroke="#FF3A00" clip-path="url(#clubs-w2)"/>
+    <path d="M34.08 117.86 C34.08 86.62 51.12 75.26 71 75.26 C90.88 75.26 107.92 86.62 107.92 117.86" stroke="#FF3A00" clip-path="url(#clubs-w3)"/>
+    <path d="M7.1 117.86 L134.9 117.86" stroke="#00D37C" clip-path="url(#clubs-w4)"/>
+    <path d="M7.1 117.86 L134.9 117.86" stroke="#00D37C" clip-path="url(#clubs-w5)"/>
+    <path d="M134.9 117.86 C134.9 93.72 127.8 84.49 115.02 84.49 C107.21 84.49 101.53 87.33 101.96 91.45" stroke="#AD54FF" clip-path="url(#clubs-w6)"/>
+  </g>
+</svg>

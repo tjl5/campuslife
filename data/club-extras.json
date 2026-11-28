@@ -1,0 +1,90 @@
+{
+  "people": [
+    { "id": "hussain", "name": "Hussain Al-Aali", "major": "Mechanical Engineering", "year": 4, "bio": "Robots, rally cars and too much karak.", "status": { "emoji": "🤖", "text": "Prepping kits for tonight", "presence": "online" }, "clubs": { "robotics-club": "President" }, "badges": ["25 events attended", "Club founder"] },
+    { "id": "sara", "name": "Sara Ahmed", "major": "Computer Engineering", "year": 3, "bio": "Embedded systems nerd. Ask me about line followers.", "status": { "emoji": "📚", "text": "Studying", "presence": "away" }, "clubs": { "robotics-club": "Officer", "volunteering-club": "Member" }, "badges": ["12 events attended", "10 volunteer hours"] },
+    { "id": "fatima", "name": "Fatima Yusuf", "major": "Information Systems", "year": 2, "bio": "Beach clean-ups every month since first year.", "status": { "emoji": "🌊", "text": "See you Saturday", "presence": "online" }, "clubs": { "volunteering-club": "President", "heritage-arts-society": "Member" }, "badges": ["40 volunteer hours", "Early bird"] },
+    { "id": "ali", "name": "Ali Mahdi", "major": "Computer Science", "year": 3, "bio": "Backend dev, futsal on Thursdays.", "status": { "emoji": "⚽", "text": "Free to chat", "presence": "online" }, "clubs": { "robotics-club": "Member", "futsal-club": "Officer" }, "badges": ["8 events attended"] },
+    { "id": "zainab", "name": "Zainab Isa", "major": "Graphic Design", "year": 2, "bio": "I make the posters. Sadu weaving on weekends.", "status": { "emoji": "🎨", "text": "Designing the forum poster", "presence": "dnd" }, "clubs": { "heritage-arts-society": "Officer", "volunteering-club": "Member" }, "badges": ["First event"] },
+    { "id": "mohamed", "name": "Mohamed Saleh", "major": "Electrical Engineering", "year": 4, "bio": "Soldering iron always warm.", "status": { "emoji": "🔧", "text": "In the lab", "presence": "online" }, "clubs": { "robotics-club": "Officer" }, "badges": ["15 events attended"] },
+    { "id": "maryam", "name": "Maryam Abdulla", "major": "Business Administration", "year": 3, "bio": "Pitch decks and planners.", "status": { "emoji": "🚀", "text": "Startup Weekend countdown", "presence": "away" }, "clubs": { "entrepreneurship-club": "President", "volunteering-club": "Member" }, "badges": ["10 events attended"] },
+    { "id": "yousif", "name": "Yousif Khalil", "major": "Computer Science", "year": 1, "bio": "First year, first robot.", "status": { "emoji": "🎯", "text": "Looking for events", "presence": "online" }, "clubs": { "robotics-club": "Member" }, "badges": ["First event"] },
+    { "id": "noor", "name": "Noor Hasan", "major": "Nursing", "year": 3, "bio": "Blood drive volunteer, three years running.", "status": { "emoji": "💉", "text": "Donate on Tuesday!", "presence": "online" }, "clubs": { "volunteering-club": "Officer" }, "badges": ["30 volunteer hours"] },
+    { "id": "ahmed", "name": "Ahmed Jassim", "major": "Architecture", "year": 4, "bio": "Oud and old Manama doors.", "status": { "emoji": "🎶", "text": "", "presence": "invisible" }, "clubs": { "heritage-arts-society": "President" }, "badges": ["20 events attended"] },
+    { "id": "hamad", "name": "Hamad Rashid", "major": "Physical Education", "year": 2, "bio": "Goalkeeper. Sports Day volunteer lead.", "status": { "emoji": "🧤", "text": "Training", "presence": "away" }, "clubs": { "futsal-club": "President" }, "badges": ["12 volunteer hours"] }
+  ],
+  "channels": {
+    "robotics-club": [
+      { "id": "general", "name": "general", "unread": 3 },
+      { "id": "event-ideas", "name": "event-ideas", "unread": 2 },
+      { "id": "announcements", "name": "announcements", "officersOnly": true, "unread": 0 },
+      { "id": "help-desk", "name": "help-desk", "unread": 0 }
+    ],
+    "volunteering-club": [
+      { "id": "general", "name": "general", "unread": 1 },
+      { "id": "event-ideas", "name": "event-ideas", "unread": 0 },
+      { "id": "volunteering", "name": "volunteering", "unread": 4 },
+      { "id": "announcements", "name": "announcements", "officersOnly": true, "unread": 1 }
+    ],
+    "default": [
+      { "id": "general", "name": "general", "unread": 0 },
+      { "id": "event-ideas", "name": "event-ideas", "unread": 0 },
+      { "id": "announcements", "name": "announcements", "officersOnly": true, "unread": 0 }
+    ]
+  },
+  "messages": {
+    "robotics-club/event-ideas": [
+      { "id": "r1", "author": "hussain", "text": "Pinned: drop ideas for next semester's build nights here. One idea per message so we can react 👍", "at": "2026-11-20T18:05", "pinned": true },
+      { "id": "r2", "author": "sara", "text": "Sumo robots! Two bots, one ring, last one standing wins.", "at": "2026-11-27T20:14", "reactions": { "🔥": 6, "👍": 3 } },
+      { "id": "r3", "author": "yousif", "text": "Could we do a beginner track? Some of us have never soldered before 😅", "at": "2026-11-28T09:30", "reactions": { "👍": 5 } },
+      { "id": "r4", "author": "mohamed", "text": "Yes. Tonight's Build-a-Bot is basically that, then we can run a follow-up in January.", "at": "2026-11-28T09:42", "replyTo": "r3" },
+      { "id": "r5", "author": "ali", "text": "Drone obstacle course in the Sports Hall? I can ask the futsal club for a slot.", "at": "2026-11-29T08:51", "reactions": { "🚁": 2 } }
+    ],
+    "robotics-club/general": [
+      { "id": "g1", "author": "hussain", "text": "Kits are ready for tonight. Bring a laptop with the Arduino IDE installed.", "at": "2026-11-29T08:45", "pinned": true },
+      { "id": "g2", "author": "sara", "text": "Lab opens at 5:30 if anyone wants to set up early.", "at": "2026-11-29T09:02" },
+      { "id": "g3", "author": "yousif", "text": "Is there parking near the Engineering building after 5?", "at": "2026-11-29T09:20" }
+    ],
+    "volunteering-club/volunteering": [
+      { "id": "v1", "author": "fatima", "text": "Pinned: Saturday clean-up moved to 7:30. Bus leaves campus at 06:50 from the main gate.", "at": "2026-11-29T08:10", "pinned": true },
+      { "id": "v2", "author": "noor", "text": "Blood drive is full but the waitlist moves fast. Eat breakfast if you're donating!", "at": "2026-11-28T16:00" },
+      { "id": "v3", "author": "zainab", "text": "I'll bring extra gloves and bin bags 🧤", "at": "2026-11-29T09:05", "reactions": { "💚": 4 } }
+    ]
+  },
+  "posts": {
+    "robotics-club": [
+      { "id": "p1", "author": "hussain", "at": "2026-11-29T08:45", "text": "Kits are ready for Build-a-Bot Night tonight! 30 seats, 24 taken. Bring a laptop with the Arduino IDE.", "eventId": "build-a-bot-night", "reactions": { "🔥": 18, "🤖": 9 } },
+      { "id": "p2", "author": "sara", "at": "2026-11-24T13:10", "text": "Our line-follower took 2nd place at the GCC Robotics Cup in Doha. Proud of the team!", "reactions": { "🏆": 41, "👏": 22 } }
+    ],
+    "volunteering-club": [
+      { "id": "p3", "author": "fatima", "at": "2026-11-28T19:30", "text": "Beach Clean-up update: we now start at 7:30 to beat the heat and the tide. Bus at 06:50.", "eventId": "beach-clean-up", "reactions": { "🌊": 15, "👍": 12 } },
+      { "id": "p4", "author": "noor", "at": "2026-11-25T10:00", "text": "Blood Donation Drive on Tue 1 Dec is full. Join the waitlist, spots usually open the day before.", "eventId": "blood-donation-drive", "reactions": { "❤️": 20 } }
+    ],
+    "student-council": [
+      { "id": "p5", "author": "maryam", "at": "2026-11-27T12:00", "text": "Board Games & Karak Night is back on Wed 2 Dec. Carrom tournament at 8:30!", "eventId": "board-games-karak-night", "reactions": { "🎲": 14 } }
+    ],
+    "entrepreneurship-club": [
+      { "id": "p6", "author": "maryam", "at": "2026-11-26T11:00", "text": "Startup Weekend: only a few seats left. Teams form on Thursday night.", "eventId": "startup-weekend", "reactions": { "🚀": 25 } }
+    ],
+    "heritage-arts-society": [
+      { "id": "p7", "author": "ahmed", "at": "2026-11-23T17:00", "text": "The Youth Heritage Forum is full, but we'll stream the oud session in our chat.", "eventId": "youth-heritage-forum", "reactions": { "🎶": 11 } }
+    ],
+    "futsal-club": [
+      { "id": "p8", "author": "hamad", "at": "2026-11-22T21:00", "text": "Inter-college futsal draw is out. CIT plays Engineering on Thursday 8 PM.", "reactions": { "⚽": 19 } }
+    ]
+  },
+  "reviews": {
+    "robotics-club": [
+      { "author": "Yousif K.", "stars": 5, "text": "Joined with zero experience and built my first robot in a month. Officers are super patient.", "at": "2026-11-10" },
+      { "author": "Anonymous", "stars": 5, "text": "Best organized club on campus. Events start on time.", "at": "2026-10-28" },
+      { "author": "Ali M.", "stars": 4, "text": "Great projects, the lab gets crowded on build nights though.", "at": "2026-10-15" }
+    ],
+    "volunteering-club": [
+      { "author": "Sara A.", "stars": 5, "text": "Every hour is logged, and the clean-ups are actually fun.", "at": "2026-11-12" },
+      { "author": "Anonymous", "stars": 4, "text": "Lots of early mornings, but worth it.", "at": "2026-10-30" }
+    ],
+    "default": [
+      { "author": "Anonymous", "stars": 5, "text": "Friendly people and well-run events.", "at": "2026-11-01" },
+      { "author": "Maryam A.", "stars": 4, "text": "Good activities, would love more of them.", "at": "2026-10-20" }
+    ]
+  }
+}

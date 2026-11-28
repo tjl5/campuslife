@@ -4,3 +4,4 @@ captures/
 *.log
 .env
 # docs/ is the published GitHub Pages site: keep it committed
+*.tsbuildinfo

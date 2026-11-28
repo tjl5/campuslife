@@ -1,0 +1,342 @@
+.showcase {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: var(--font);
+  color: #fff;
+  background: #1a0b33;
+}
+.showcase[data-theme='light'] {
+  background: #efeaff;
+  color: #1d1d1f;
+}
+.showcase[data-bg='0'] {
+  background: transparent !important;
+}
+.bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: opacity 300ms ease;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .bg {
+    background-attachment: scroll;
+  }
+}
+
+/* toolbar */
+.toolbarWrap {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  padding: 14px 12px 0;
+}
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 6px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.14);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 10px 30px rgba(10, 0, 30, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+.toolbar::-webkit-scrollbar {
+  display: none;
+}
+[data-theme='light'] .toolbar {
+  background: rgba(255, 255, 255, 0.62);
+  border-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(80, 40, 160, 0.15), inset 0 1px 0 #fff;
+}
+.seg {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.18);
+  flex-shrink: 0;
+}
+[data-theme='light'] .seg {
+  background: rgba(60, 30, 120, 0.07);
+}
+.segBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0.78;
+  transition: background 160ms, opacity 160ms;
+}
+.segBtn:hover {
+  opacity: 1;
+}
+.segBtn.on {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1d1d1f;
+  opacity: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.tool {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+.tool:hover:not(:disabled),
+.textTool:hover {
+  background: rgba(255, 255, 255, 0.16);
+  opacity: 1;
+}
+[data-theme='light'] .tool:hover:not(:disabled),
+[data-theme='light'] .textTool:hover {
+  background: rgba(60, 30, 120, 0.08);
+}
+.tool:disabled {
+  opacity: 0.3;
+}
+.textTool {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+.textTool kbd {
+  font: inherit;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(127, 127, 127, 0.22);
+}
+.scale {
+  min-width: 44px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+.divider {
+  width: 1px;
+  height: 24px;
+  background: currentColor;
+  opacity: 0.18;
+  flex-shrink: 0;
+}
+@media (max-width: 1250px) {
+  .segLabel {
+    display: none;
+  }
+}
+.menuWrap {
+  position: relative;
+}
+.catcher {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+.dropdown {
+  position: fixed;
+  z-index: 41;
+  margin-top: 8px;
+  width: 270px;
+  padding: 6px;
+  border-radius: 18px;
+  background: rgba(30, 20, 50, 0.92);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  color: #fff;
+}
+[data-theme='light'] .dropdown {
+  background: rgba(255, 255, 255, 0.95);
+  color: #1d1d1f;
+  border-color: #fff;
+}
+.dropdown button {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+.dropdown button span {
+  font-size: 12px;
+  opacity: 0.65;
+}
+.dropdown button:hover {
+  background: rgba(127, 127, 127, 0.18);
+}
+.exitFull {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 500;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(30, 20, 50, 0.55);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  opacity: 0.55;
+  transition: opacity 160ms;
+}
+.exitFull:hover {
+  opacity: 1;
+}
+
+/* stage */
+.stage {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+.stageFull {
+  position: absolute;
+  inset: 0;
+}
+.fit {
+  position: relative;
+}
+.scaler {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+.rotor {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.fullApp {
+  position: absolute;
+  inset: 0;
+}
+.duo {
+  display: flex;
+  gap: 56px;
+  align-items: flex-end;
+}
+.duoLand {
+  flex-direction: column;
+  gap: 48px;
+  align-items: center;
+}
+.duoCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.duoLabel {
+  height: 36px;
+  line-height: 36px;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0;
+}
+.themePill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.16);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+[data-theme='light'] .themePill {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: #fff;
+}
+
+/* reset confirm */
+.confirm {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 0, 30, 0.45);
+}
+.confirmBox {
+  position: relative;
+  z-index: 41;
+  width: min(360px, calc(100% - 32px));
+  padding: 22px;
+  border-radius: 24px;
+  background: #fff;
+  color: #1d1d1f;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+}
+.confirmBox h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+.confirmBox p {
+  margin: 0 0 18px;
+  color: #6e6e73;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.confirmBox div {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.confirmBox button {
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 20px;
+  background: #f2f2f7;
+  font-weight: 600;
+}
+.confirmBox .danger {
+  background: #ff3b30;
+  color: #fff;
+}

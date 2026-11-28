@@ -1,0 +1,107 @@
+.root {
+  position: fixed;
+  inset: 0;
+  z-index: 800;
+  background: #e9e7ef;
+  color: #1d1d1f;
+}
+.bar {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid #fff;
+  box-shadow: 0 10px 30px rgba(40, 20, 90, 0.18);
+  max-width: calc(100% - 24px);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.title {
+  font-size: 14px;
+}
+.boards,
+.zoom {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.boards button,
+.zoom button {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: rgba(60, 30, 120, 0.07);
+  font-size: 13px;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+}
+.boards button:hover,
+.zoom button:hover {
+  background: rgba(173, 84, 255, 0.18);
+}
+.zoom span {
+  min-width: 44px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.hint {
+  font-size: 12px;
+  color: #6e6e73;
+}
+.close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #1d1d1f;
+  color: #fff;
+}
+.canvas {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+.canvas:active {
+  cursor: grabbing;
+}
+.world {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.svgHost svg {
+  display: block;
+}
+.idLabel {
+  cursor: pointer;
+  fill: #ad54ff !important;
+  text-decoration: underline;
+}
+.idLabel:hover {
+  fill: #ff3a00 !important;
+}
+.loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: #6e6e73;
+}
