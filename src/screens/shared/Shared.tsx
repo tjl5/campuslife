@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useRef, useState } from 'react';
-import { clubById, clubs, eventById, events, student, topicInfo, Topic } from '../../data';
+import { clubById, clubs, eventById, events, student, tagInfo, topicInfo, Topic } from '../../data';
 import { useNav, useRoute } from '../../app/nav';
 import { APP_VERSION } from '../../config';
 import { downloadCertificate } from '../../lib/certificate';
@@ -261,6 +261,11 @@ export function ProfileScreen() {
       {p.interests.length > 0 && (
         <Group label="Interests">
           <div className={s.chips}>
+            {(p.tags ?? []).map((i) => tagInfo(i)).filter(Boolean).map((tg) => (
+              <span key={tg!.id} className={s.interest}>
+                {tg!.emoji} {tg!.label}
+              </span>
+            ))}
             {p.interests.map((i) => (
               <span key={i} className={s.interest}>
                 {topicInfo(i).emoji} {topicInfo(i).short}
@@ -391,7 +396,7 @@ export function EditProfileScreen() {
         <StatusEditor value={draft.status} onChange={(v) => setDraft({ ...draft, status: v })} />
         <h3 className={s.h3}>Interests</h3>
         <p className={s.meta}>Changing these updates your suggestions.</p>
-        <InterestPicker value={draft.interests} onChange={(v: Topic[]) => setDraft({ ...draft, interests: v })} />
+        <InterestPicker value={draft.interests} onChange={(v: Topic[]) => setDraft({ ...draft, interests: v })} tags={draft.tags ?? []} onTags={(v: string[]) => setDraft({ ...draft, tags: v })} />
         <h3 className={s.h3}>Public clubs</h3>
         <Group>
           {memberOf.map((c) => (

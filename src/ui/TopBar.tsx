@@ -109,7 +109,7 @@ export const Page = forwardRef<PageHandle, {
         {showLargeHeader && (
           <div className={s.largeHead}>
             <div className={s.largeTitles} data-tour="greeting">
-              <h1 className={s.largeTitle}>{p.title}</h1>
+              <h1 className={`${s.largeTitle} ${typeof p.title === 'string' && p.title.length > 13 ? s.largeTitleLong : ''}`}>{p.title}</h1>
               {p.largeSub && <p className={s.largeSub}>{p.largeSub}</p>}
             </div>
             <div className={s.largeActions}>

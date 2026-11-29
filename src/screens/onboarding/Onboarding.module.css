@@ -335,3 +335,17 @@
   font-weight: 600;
   text-align: center;
 }
+
+.tagHead {
+  margin: 22px 0 10px;
+  font-size: calc(13px * var(--ts));
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text2);
+}
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

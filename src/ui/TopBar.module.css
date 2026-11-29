@@ -125,6 +125,10 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.largeTitleLong {
+  font-size: calc(26px * var(--ts));
+  letter-spacing: -0.7px;
+}
 .largeSub {
   margin: 4px 0 0;
   font-size: calc(15px * var(--ts));

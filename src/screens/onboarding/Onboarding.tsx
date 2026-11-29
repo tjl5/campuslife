@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { ReactNode, useEffect, useRef, useState } from 'react';
-import { student, TOPICS, Topic } from '../../data';
+import { INTEREST_TAGS, student, TOPICS, Topic } from '../../data';
 import { mkRoute, useNav, useRoute } from '../../app/nav';
 import { useT } from '../../lib/i18n';
 import { useStore } from '../../store/store';
@@ -175,7 +175,7 @@ export function BioScreen() {
   const [bio, setBio] = useState(state.profile.bio);
   return (
     <Shell step={2} title="About you" canSkip onContinue={() => { update((x) => ({ ...x, profile: { ...x.profile, bio } })); next(); }}>
-      <div className={s.uni}>
+      <div className={s.uni} data-pitch="uni">
         <span className={s.uniLabel}>
           <Icon name="lock" size={14} /> From your university profile
         </span>
@@ -280,36 +280,55 @@ export function StatusScreen() {
 }
 
 /* ---------- O4 Interests ---------- */
-export function InterestPicker({ value, onChange }: { value: Topic[]; onChange: (v: Topic[]) => void }) {
+export function InterestPicker({ value, onChange, tags, onTags }: { value: Topic[]; onChange: (v: Topic[]) => void; tags?: string[]; onTags?: (v: string[]) => void }) {
   return (
-    <div className={s.interests}>
-      {TOPICS.map((tp) => {
-        const on = value.includes(tp.id);
-        return (
-          <motion.button
-            key={tp.id}
-            whileTap={{ scale: 0.95 }}
-            className={`${s.interest} ${on ? s.interestOn : 'glass'}`}
-            style={on ? { background: tp.color, borderColor: tp.color } : undefined}
-            aria-pressed={on}
-            onClick={() => onChange(on ? value.filter((x) => x !== tp.id) : [...value, tp.id])}
-          >
-            <span>{tp.emoji}</span>
-            <span>{tp.short}</span>
-          </motion.button>
-        );
-      })}
-    </div>
+    <>
+      <div className={s.interests} data-pitch="interests">
+        {TOPICS.map((tp) => {
+          const on = value.includes(tp.id);
+          return (
+            <motion.button
+              key={tp.id}
+              whileTap={{ scale: 0.95 }}
+              className={`${s.interest} ${on ? s.interestOn : 'glass'}`}
+              style={on ? { background: tp.color, borderColor: tp.color } : undefined}
+              aria-pressed={on}
+              data-pitch={`interest-${tp.id}`}
+              onClick={() => onChange(on ? value.filter((x) => x !== tp.id) : [...value, tp.id])}
+            >
+              <span>{tp.emoji}</span>
+              <span>{tp.short}</span>
+            </motion.button>
+          );
+        })}
+      </div>
+      {tags && onTags && (
+        <>
+          <h3 className={s.tagHead}>More specific</h3>
+          <div className={s.tagRow} data-pitch="interest-tags">
+            {INTEREST_TAGS.map((tg) => {
+              const on = tags.includes(tg.id);
+              return (
+                <Chip key={tg.id} size="lg" selected={on} onClick={() => onTags(on ? tags.filter((x) => x !== tg.id) : [...tags, tg.id])} data-pitch={`tag-${tg.id}`}>
+                  {tg.emoji} {tg.label}
+                </Chip>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </>
   );
 }
 export function InterestsScreen() {
   const { state, update } = useStore();
   const next = useNext(4);
   const [v, setV] = useState<Topic[]>(state.profile.interests);
-  const left = Math.max(0, 3 - v.length);
+  const [tg, setTg] = useState<string[]>(state.profile.tags ?? []);
+  const left = Math.max(0, 3 - v.length - tg.length);
   return (
-    <Shell step={4} title="Your interests" sub="What are you into? Pick at least 3." onContinue={() => { update((x) => ({ ...x, profile: { ...x.profile, interests: v } })); next(); }} disabled={left > 0} continueLabel={left > 0 ? `Pick ${left} more` : 'Continue'}>
-      <InterestPicker value={v} onChange={setV} />
+    <Shell step={4} title="Your interests" sub="What are you into? Pick at least 3." onContinue={() => { update((x) => ({ ...x, profile: { ...x.profile, interests: v, tags: tg } })); next(); }} disabled={left > 0} continueLabel={left > 0 ? `Pick ${left} more` : 'Continue'}>
+      <InterestPicker value={v} onChange={setV} tags={tg} onTags={setTg} />
     </Shell>
   );
 }
@@ -372,7 +391,7 @@ export function LoaderScreen() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   return (
-    <div className={s.loader}>
+    <div className={s.loader} data-pitch="loader">
       <LogoSymbol size={150} weave />
       <div className={s.indeterminate} aria-hidden>
         <span />

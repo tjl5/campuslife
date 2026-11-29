@@ -93,6 +93,16 @@ export const TOPICS: { id: Topic; label: string; short: string; emoji: string; c
   { id: 'clubs-social', label: 'Clubs & Social', short: 'Clubs & Social', emoji: '🎉', color: '#FFD60A' },
   { id: 'student-services', label: 'Student Services', short: 'Student Services', emoji: '🎓', color: '#8E8E93' },
 ];
+/** Specific interests shown under the topics in O4 / P2. Each one counts toward its topic for suggestions. */
+export const INTEREST_TAGS: { id: string; label: string; emoji: string; topic: Topic; color: string }[] = [
+  { id: 'programming', label: 'Programming', emoji: '⌨️', topic: 'tech', color: '#00BFFF' },
+  { id: 'astrophysics', label: 'Astrophysics', emoji: '🔭', topic: 'academic', color: '#AD54FF' },
+  { id: 'robotics', label: 'Robotics', emoji: '🤖', topic: 'tech', color: '#00BFFF' },
+  { id: 'ai', label: 'AI & Data', emoji: '🧠', topic: 'tech', color: '#00BFFF' },
+  { id: 'photography', label: 'Photography', emoji: '📷', topic: 'arts', color: '#FF52D9' },
+  { id: 'startups', label: 'Startups', emoji: '🚀', topic: 'business', color: '#AD54FF' },
+];
+export const tagInfo = (id: string) => INTEREST_TAGS.find((x) => x.id === id);
 export const topicInfo = (t: Topic) => TOPICS.find((x) => x.id === t)!;
 
 export const TYPES: { id: EventType; label: string }[] = [

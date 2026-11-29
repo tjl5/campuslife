@@ -156,7 +156,7 @@ export function EventDetailsScreen() {
             {r?.status === 'registered' && e.change && <Tag tone="orange">Changed</Tag>}
           </div>
           {e.rating && (
-            <div className={s.ratingLine}>
+            <div className={s.ratingLine} data-pitch="rating">
               <span className={s.star}>★ {e.rating.average.toFixed(1)}</span>
               <span>
                 {e.rating.count} reviews{e.rating.note ? ` · ${e.rating.note}` : ''}
@@ -207,7 +207,7 @@ export function EventDetailsScreen() {
               {dayShort(e.registrationCloses.slice(0, 10))}, {time12(e.registrationCloses.slice(11))}
             </p>
             {isUpcoming(e) && (
-              <div className={s.friends}>
+              <div className={s.friends} data-pitch="friends">
                 <span className={s.faces}>
                   <span style={{ background: '#FF3A00' }}>👤</span>
                   <span style={{ background: '#FF52D9' }}>👤</span>

@@ -1,4 +1,4 @@
-import { CLEvent, events, EventType, Perk, Topic, student } from '../data';
+import { CLEvent, events, EventType, Perk, tagInfo, Topic, student } from '../data';
 import type { State } from '../store/state';
 import { addDays, bh, dayKey, now, todayKey, weekday } from './clock';
 import { dayShort, time12 } from './format';
@@ -144,6 +144,7 @@ function audienceMatch(e: CLEvent, a: string) {
 export function interestScore(s: State, e: CLEvent) {
   let sc = 0;
   if (s.profile.interests.includes(e.topic)) sc += 2;
+  if ((s.profile.tags ?? []).some((t) => tagInfo(t)?.topic === e.topic)) sc += 1;
   if (e.audience.includes(student.college)) sc += 1;
   return sc;
 }

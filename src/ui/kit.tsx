@@ -223,7 +223,7 @@ function StarShape({ size, filled }: { size: number; filled: boolean }) {
   );
 }
 
-export function TextField({ label, value, onChange, placeholder, error, hint, type = 'text', maxLength, multiline, inputMode, right, autoFocus, rows = 3, id, onBlur, readOnly }: {
+export function TextField({ label, value, onChange, placeholder, error, hint, type = 'text', maxLength, multiline, inputMode, right, autoFocus, rows = 3, id, onBlur, onFocus, readOnly }: {
   label?: string;
   value: string;
   onChange: (v: string) => void;
@@ -239,6 +239,7 @@ export function TextField({ label, value, onChange, placeholder, error, hint, ty
   rows?: number;
   id?: string;
   onBlur?: () => void;
+  onFocus?: () => void;
   readOnly?: boolean;
 }) {
   const fid = id ?? 'f' + (label ?? placeholder ?? '').replace(/\W/g, '');
@@ -254,7 +255,7 @@ export function TextField({ label, value, onChange, placeholder, error, hint, ty
         {multiline ? (
           <textarea id={fid} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} maxLength={maxLength} rows={rows} onBlur={onBlur} autoFocus={autoFocus} aria-invalid={!!error} readOnly={readOnly} />
         ) : (
-          <input id={fid} type={type} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} maxLength={maxLength} inputMode={inputMode} onBlur={onBlur} autoFocus={autoFocus} aria-invalid={!!error} readOnly={readOnly} />
+          <input id={fid} type={type} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} maxLength={maxLength} inputMode={inputMode} onBlur={onBlur} onFocus={onFocus} autoFocus={autoFocus} aria-invalid={!!error} readOnly={readOnly} />
         )}
         {right}
       </div>

@@ -76,7 +76,7 @@ export function jumpState(id: ScreenId, o: JumpOpts = {}): NavState {
     case 'A2': return st([r('A2')]);
     case 'A3': return st([r('A2'), r('A3')]);
     case 'A4': return st([r('A2'), r('A4')]);
-    case 'A5': return st([r('A2'), r('A4'), r('A5', { email: '202301234@stu.uob.edu.bh' })]);
+    case 'A5': return st([r('A2'), r('A4'), r('A5', { email: '202401234@stu.uob.edu.bh' })]);
     case 'O1': case 'O2': case 'O3': case 'O4': case 'O5': return st([r(id)]);
     case 'O6': return st([r('O6', { stay: true })]);
     case 'H1': return st([r('H1')]);

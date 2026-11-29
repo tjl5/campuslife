@@ -14,6 +14,7 @@ export interface Controller {
   jump: (id: ScreenId, opts?: JumpOpts) => void;
   current: () => ScreenId;
   snapshot: () => NavState;
+  set: (n: NavState) => void;
 }
 export interface AppInstanceProps {
   instanceId: string;
@@ -133,6 +134,7 @@ export function AppInstance(p: AppInstanceProps) {
     p.register(p.instanceId, {
       jump: (id, opts) => setNav(jumpState(id, opts)),
       snapshot: () => navRef.current,
+      set: (n) => setNav(n),
       current: () => {
         const n = navRef.current;
         return (n.overlay?.id ?? n.sheet?.id ?? n.stack[n.stack.length - 1].id) as ScreenId;

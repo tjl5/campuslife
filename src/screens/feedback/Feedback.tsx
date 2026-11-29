@@ -36,8 +36,8 @@ export function ReviewWarning() {
 }
 
 /** Review text that must be edited after a failed check before Submit unlocks. */
-export function useModeratedText() {
-  const [text, setText] = useState('');
+export function useModeratedText(initial = '') {
+  const [text, setText] = useState(initial);
   const [blocked, setBlocked] = useState<string | null>(null);
   const result = useMemo(() => checkReview(text), [text]);
   const onChange = (v: string) => {
@@ -66,7 +66,7 @@ export function RateScreen() {
   const [details, setDetails] = useState({ content: 0, organization: 0, venue: 0 });
   const [chips, setChips] = useState<string[]>([]);
   const [anon, setAnon] = useState(false);
-  const mod = useModeratedText();
+  const mod = useModeratedText(route.params.prefill ?? '');
   const options = overall >= 4 ? HIGH : overall > 0 && overall <= 2 ? LOW : overall === 3 ? [...HIGH.slice(0, 2), ...LOW.slice(0, 2)] : HIGH;
 
   const submit = () => {

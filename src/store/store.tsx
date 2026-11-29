@@ -26,23 +26,26 @@ interface Store {
   state: State;
   update: (fn: (s: State) => State) => void;
   reset: (mode?: 'returning' | 'new') => void;
+  /** Replace the whole state (the pitch page restores step snapshots with it). */
+  replace: (s: State) => void;
 }
 const Ctx = createContext<Store | null>(null);
 
-export function StoreProvider({ children, initial }: { children: ReactNode; initial?: 'reset' }) {
-  const [state, dispatch] = useReducer(reducer, undefined, () => (initial === 'reset' ? initialState() : hydrate()));
+export function StoreProvider({ children, initial, persist = true, seed }: { children: ReactNode; initial?: 'reset'; persist?: boolean; seed?: () => State }) {
+  const [state, dispatch] = useReducer(reducer, undefined, () => (seed ? seed() : initial === 'reset' ? initialState() : hydrate()));
   const first = useRef(true);
   useEffect(() => {
     if (first.current) {
       first.current = false;
     }
-    save(STORAGE_KEY, state);
-  }, [state]);
+    if (persist) save(STORAGE_KEY, state);
+  }, [state, persist]);
   const update = useCallback((fn: (s: State) => State) => dispatch({ type: 'update', fn }), []);
   const reset = useCallback((mode: 'returning' | 'new' = 'returning') => {
     dispatch({ type: 'replace', state: mode === 'new' ? newStudentState() : initialState() });
   }, []);
-  const value = useMemo(() => ({ state, update, reset }), [state, update, reset]);
+  const replace = useCallback((st: State) => dispatch({ type: 'replace', state: st }), []);
+  const value = useMemo(() => ({ state, update, reset, replace }), [state, update, reset, replace]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

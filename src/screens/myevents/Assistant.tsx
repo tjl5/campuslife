@@ -188,7 +188,7 @@ export function AssistantScreen() {
       : [],
   );
   const [typing, setTyping] = useState(false);
-  const [input, setInput] = useState('');
+  const [input, setInput] = useState<string>(route.params.prefill ?? '');
   const scroller = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = scroller.current?.closest('[data-scroller]') as HTMLElement | null;

@@ -34,7 +34,8 @@ export function RegistrationSheet() {
   const demo = !!route.params.demoError;
   const [phone, setPhone] = useState(demo ? '3912 45' : '');
   const [phoneTouched, setPhoneTouched] = useState(demo);
-  const [answers, setAnswers] = useState<Record<string, any>>(() => (demo && e.id === 'startup-weekend' ? { 'Your role': 'Code' } : {}));
+  const pitchFix = !!route.params.pitchFix;
+  const [answers, setAnswers] = useState<Record<string, any>>(() => (demo && !pitchFix && e.id === 'startup-weekend' ? { 'Your role': 'Code' } : {}));
   const [diet, setDiet] = useState(e.perks.includes('food') ? 'None' : '');
   const [allergy, setAllergy] = useState('');
   const [access, setAccess] = useState('');
@@ -96,7 +97,7 @@ export function RegistrationSheet() {
         <span>{t('From your university profile')}</span>
         <Icon name="lock" size={18} color="var(--text3)" />
       </div>
-      <div className={s.locked}>
+      <div className={s.locked} data-pitch="locked">
         <Row label={t('Name')} value={student.name} />
         <Row label={t('Student ID')} value={student.studentId} />
         <Row label={t('Major')} value={student.major} />
@@ -109,6 +110,7 @@ export function RegistrationSheet() {
           value={phone}
           onChange={(v) => setPhone(formatPhone(v))}
           onBlur={() => setPhoneTouched(true)}
+          onFocus={pitchFix ? () => setPhone('3912 4567') : undefined}
           placeholder="3XXX XXXX"
           inputMode="tel"
           error={phoneTouched && !phoneOk ? phoneError : null}

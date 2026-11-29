@@ -58,6 +58,8 @@ export interface Profile {
   bio: string;
   status: { emoji: string; text: string; presence: Presence; clearAfter: string };
   interests: Topic[];
+  /** specific interests (INTEREST_TAGS ids) */
+  tags: string[];
   goals: string[];
   freeTimes: string[];
   hiddenClubs: string[];
@@ -145,16 +147,17 @@ export function initialState(): State {
   const clubState: Record<string, ClubState> = {};
   for (const c of clubs) clubState[c.id] = { membership: c.demoMembership, role: c.demoRole };
   return {
-    version: 1,
+    version: 2,
     signedIn: true,
     onboarded: true,
     regs,
     saved,
     profile: {
       photo: null,
-      bio: 'Computer science student who loves robotics and coffee.',
+      bio: 'Second-year computer science student into programming and astrophysics.',
       status: { emoji: '🎯', text: 'Looking for events', presence: 'online', clearAfter: 'never' },
-      interests: ['tech', 'volunteering', 'business', 'career'],
+      interests: ['tech', 'academic', 'volunteering', 'career'],
+      tags: ['programming', 'astrophysics'],
       goals: ['Learn new skills', 'Meet people', 'Earn volunteer hours'],
       freeTimes: ['Afternoon', 'Evening'],
       hiddenClubs: [],
@@ -206,6 +209,6 @@ export function newStudentState(): State {
     signedIn: false,
     onboarded: false,
     tourDone: false,
-    profile: { ...s.profile, bio: '', interests: [], goals: [], freeTimes: [], status: { emoji: '', text: '', presence: 'online', clearAfter: 'never' } },
+    profile: { ...s.profile, bio: '', interests: [], tags: [], goals: [], freeTimes: [], status: { emoji: '', text: '', presence: 'online', clearAfter: 'never' } },
   };
 }

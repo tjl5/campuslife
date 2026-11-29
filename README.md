@@ -35,7 +35,7 @@ A good 3-minute walk-through:
 6. Clubs → Discover → join an open club, or request an approval club (it is approved automatically after 5 seconds).
 7. Toolbar → **Start as → New student** for the full first-run flow: splash, sign-in (any password works), onboarding, the "Whipping up your suggestions" loader and the guided tour.
 
-The signed-in student is always the record in `data/student.json` (Alhasan Ali, Computer Science, Year 3), the way a real app would get it from the university after single sign-on.
+The signed-in student is always the record in `data/student.json` (Mohammed Badi, Computer Science, Year 2), the way a real app would get it from the university after single sign-on.
 
 ## The showcase toolbar
 
@@ -46,6 +46,20 @@ The signed-in student is always the record in `data/student.json` (Alhasan Ali, 
 - **Jump** (`Cmd/Ctrl + K`): open any of the 49 screens by ID, plus demo variants (other events, calendar views, application statuses, tour steps).
 - **Design boards**: all four boards (low fi, mid fi, hi-fi light, hi-fi dark) with pan and zoom. Click a screen ID on a board to open that screen live.
 - **Reset demo data** (bin icon): signs out and restores everything from the JSON files.
+
+## Pitch mode (`#/pitch`) and the QR page (`#/open`)
+
+A guided 5-minute presentation for the live pitch, built from the real app (spec: `design/pitch/PITCH_BRIEF.md`). Open it with the **Pitch** button in the toolbar, or go to `#/pitch`.
+
+- **Forward:** scroll down, `↓`, `Space`, `PageDown` or a presentation clicker. A step that needs an action (the hint says "Tap **Register**") will not move on until you tap the highlighted spot inside the phone. Every other tap in the phone does nothing.
+- **Back:** scroll up, `↑` or `PageUp`. This goes back one step and puts the app back exactly as that step started.
+- **Presenter keys:** `T` shows the timer and the script line for the current step (it turns amber when a chapter runs over budget). `Shift+N` forces a stuck step forward. `R` restarts with fresh demo data. `Esc` goes back to the showcase.
+- Chapter 1 always starts signed out with fresh data, on the simulated clock (Sunday 29 November 2026, 09:41). The demo runs on its own copy of the data, so the showcase's data is not touched.
+- The page is dark. Tapping **Light** in Settings → Appearance switches the app and the whole page live.
+- `#/pitch?step=<id>` opens one step directly, for rehearsing (step ids are in `src/pitch/steps.ts`).
+- `#/open` is where the QR code on the last slide leads. On a phone it offers Send to my laptop, Copy link and Continue on this phone. On a laptop it opens the showcase.
+
+Check the whole run with `npm run dev`, then `npm run pitch-test`. It plays the full pitch at 1920 × 1080 the way a presenter would, checks the gates, going back and overflow at 1280 × 720, 1440 × 900 and 1920 × 1080, and prints a time estimate. Screenshots go to `captures/pitch/`.
 
 ## Shareable URLs and screenshot mode
 

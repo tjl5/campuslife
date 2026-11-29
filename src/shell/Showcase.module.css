@@ -340,3 +340,32 @@
   background: #ff3b30;
   color: #fff;
 }
+
+/* pitch + Team Leaders */
+.pitchBtn {
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(135deg, rgba(173, 84, 255, 0.55), rgba(0, 191, 255, 0.45));
+  opacity: 1;
+}
+.leaders {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px 0 4px;
+  flex-shrink: 0;
+}
+.leaders img {
+  height: 24px;
+}
+.leadersName {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  transition: max-width 250ms var(--ease);
+}
+.leaders:hover .leadersName {
+  max-width: 110px;
+}

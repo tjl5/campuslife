@@ -405,7 +405,7 @@ function CalendarView({ items, initialDay }: { items: CLEvent[]; initialDay?: st
             ))}
             {cells.map((k, i) =>
               k ? (
-                <button key={k} className={`${s.day} ${k === sel ? s.daySel : ''} ${k === todayKey() ? s.today : ''}`} onClick={() => setSel(k)} aria-label={`${dayShort(k)}, ${onDay(k).length} events`} aria-pressed={k === sel}>
+                <button key={k} data-pitch={`day-${k}`} className={`${s.day} ${k === sel ? s.daySel : ''} ${k === todayKey() ? s.today : ''}`} onClick={() => setSel(k)} aria-label={`${dayShort(k)}, ${onDay(k).length} events`} aria-pressed={k === sel}>
                   <span className={s.dayNum}>{Number(k.slice(8))}</span>
                   <span className={s.dots}>
                     {onDay(k)

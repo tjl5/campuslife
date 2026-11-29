@@ -12,6 +12,7 @@ import { frameSize, LaptopFrame, PhoneFrame, TabletFrame } from './DeviceFrame';
 import { Device, HashState, parseHash, writeHash } from './hashState';
 import { JumpToScreen } from './JumpToScreen';
 import s from './Showcase.module.css';
+import leadersLogo from '../../assets/brand/leaders-logo.svg';
 
 const DEVICES: { id: Device; label: string; icon: string }[] = [
   { id: 'iphone', label: 'iPhone', icon: 'M8 3h8a2 2 0 012 2v14a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2zM10.5 5.5h3' },
@@ -53,6 +54,7 @@ export function Showcase() {
   useEffect(() => {
     if (initial.theme) update((x) => ({ ...x, settings: { ...x.settings, theme: initial.theme! } }));
     if (initial.start === 'new') reset('new');
+    if (initial.start === 'returning') update((x) => ({ ...x, signedIn: true, onboarded: true }));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const theme = useResolvedTheme(state.settings.theme);
@@ -274,6 +276,14 @@ export function Showcase() {
             <button className={s.tool} onClick={() => setConfirmReset(true)} aria-label="Reset demo data" title="Reset demo data">
               <Icon name="trash" size={17} />
             </button>
+            <span className={s.divider} />
+            <a className={`${s.textTool} ${s.pitchBtn}`} href="#/pitch" title="Open the guided pitch">
+              <Icon name="sparkle" size={16} /> Pitch
+            </a>
+            <span className={s.leaders} title="Team Leaders">
+              <img src={leadersLogo} alt="Team Leaders" />
+              <span className={s.leadersName}>Team Leaders</span>
+            </span>
           </div>
         </div>
       )}
